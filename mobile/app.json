@@ -1,0 +1,6 @@
+{"expo":{"name":"SoulCash","slug":"soulcash","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"automatic",
+"ios":{"bundleIdentifier":"com.soulcash.app","supportsTablet":false,"infoPlist":{"ITSAppUsesNonExemptEncryption":false}},
+"android":{"package":"com.soulcash.app"},
+"plugins":["expo-secure-store","expo-localization",["expo-camera",{"cameraPermission":"SoulCash needs the camera to scan QR codes."}],
+["expo-image-picker",{"cameraPermission":"SoulCash needs the camera to verify your identity."}],
+["@stripe/stripe-react-native",{"merchantIdentifier":"merchant.com.soulcash.app","enableGooglePay":true}]]}}
